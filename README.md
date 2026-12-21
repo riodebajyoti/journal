@@ -1,7 +1,7 @@
 # Journal
 
-A collection of field guides and articles.
+[Open the journal website](https://riodebajyoti.github.io/journal/) for field guides and articles. The homepage has room for entries on different topics.
 
-## Articles
+1. [North Sentinel](https://riodebajyoti.github.io/journal/north-sentinel.html) · Geography
 
-1. [North Sentinel](north-sentinel.md) · A protected island, its people, and the reef around it.
+The HTML pages are published to GitHub Pages by GitHub Actions.
