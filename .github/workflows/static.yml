@@ -23,6 +23,9 @@ jobs:
         run: |
           mkdir -p public
           cp -- ./*.html public/
+          for image in island.jpg map.png coconut-crab.jpg; do
+            if [ -f "$image" ]; then cp -- "$image" public/; fi
+          done
           if [ -d assets ]; then cp -R -- assets public/assets; fi
           test -s public/index.html
           test -s public/north-sentinel.html
